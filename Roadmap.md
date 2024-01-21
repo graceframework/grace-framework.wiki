@@ -3,14 +3,14 @@
 ## 2024.0.x
 
 * JDK 17, 21
-* Gradle 8
 * Groovy 4.0.18, support Groovy 5.0
+* Gradle 8
 * Grace Async & Events 7.0.x
 * Grace Cache 7.0.x
 * Grace Data 2024.0.x
 * Grace Data Hibernate 2024.0.x
 * Grace Database Migration 7.0.x
-* Grace Profiles: base, plugin, profile, rest-api, web-plugin, web 2024.1.x
+* Grace Profiles: base, plugin, profile, rest-api, web-plugin, web 2024.0.x
 * Grace Scaffolding & Fields 7.0.x
 * Grace Views 7.0.x
 * Spring Framework 6.1 and Spring Boot 3.2
@@ -19,8 +19,8 @@
 ## 2023.1.x
 
 * JDK 17
-* Gradle 8
 * Groovy 4.0.17, support Groovy 5.0
+* Gradle 8
 * Grace Async & Events 6.1.x
 * Grace Cache 6.1.x
 * Grace Data 2023.1.x
@@ -30,14 +30,14 @@
 * Grace Scaffolding & Fields 6.1.x
 * Grace Views 6.1.x
 * SiteMesh 3.2
-* Spring Framework 6.1 and Spring Boot 3.1
+* Spring Framework 6.0 and Spring Boot 3.1
 * Tomcat 10.1.x
 
 ## 2023.0.x
 
 * JDK 17
-* Gradle 8
 * Groovy 4.0.15
+* Gradle 8
 * Grace Async & Events 6.0.x
 * Grace Cache 6.0.x
 * Grace Data 2023.0.x
@@ -55,8 +55,8 @@
 ## 2022.6.x
 
 * JDK 11
-* Gradle 8
 * Groovy 3.0.20
+* Gradle 8
 * Grace Async & Events 5.6.x
 * Grace Cache 5.6.x
 * Grace Data 2022.6.x
@@ -76,8 +76,8 @@
 ## 2022.5.x (active)
 
 * JDK 11
-* Gradle 8
 * Groovy 3.0.20
+* Gradle 8
 * Grace Async & Events 5.5.x
 * Grace Cache 5.5.x
 * Grace Data 2022.5.x
@@ -91,7 +91,7 @@
 
 - [x] Grace Generator API
 - [ ] Grace CLI
-- [x] New command `new`, `plugin new`
+- [x] New command `new`, `plugin new`, `generate`
 
 ## 2022.4.x
 
@@ -136,8 +136,8 @@
 ## 2022.2.x
 
 * JDK 11
-* Gradle 7.6.2，support Gradle 8
 * Groovy 3.0.18
+* Gradle 7.6.2，support Gradle 8
 * Grace Async & Events 5.2.x
 * Grace Cache 5.2.x
 * Grace Data 2022.2.x
@@ -147,6 +147,7 @@
 * Grace Scaffolding & Fields 5.2.x
 * Grace Views 5.2.x
 * Spring Framework 5.3 and Spring Boot 2.7
+* Tomcat 9.0.76
 
 - [ ] Merge GSP into Grace Framework
 - [ ] GSP support JSP 2.2 and JSTL 1.2
@@ -154,6 +155,7 @@
 ## 2022.1.x
 
 * JDK 11
+* Groovy 3.0.17
 * Gradle 7.6.1，support Gradle 8
 * Grace Async & Events 5.1.x
 * Grace Cache 5.1.x
@@ -164,15 +166,17 @@
 * Grace Scaffolding & Fields 5.1.x
 * Grace Views 5.1.x
 * Spring Framework 5.3 and Spring Boot 2.7
+* Tomcat 9.0.76
 
 - [ ] Import Spring Boot CLI
 - [ ] Initial implement `grace run`
+- [ ] Grace Dynamic Modules Plugin
 
 ## 2022.0.x
 
 * JDK 11
-* Gradle 7
 * Groovy 3.0.15
+* Gradle 7
 * Grace Async & Events 5.0.x
 * Grace Cache 5.0.x
 * Grace Data 2022.0.x
@@ -182,8 +186,9 @@
 * Grace Scaffolding & Fields 5.0.x
 * Grace Views 5.0.x
 * Spring Framework 5.3 and Spring Boot 2.7
+* Tomcat 9.0.76
 
-- [ ] New modules: `grace-api`, `grace-boot`, `grace-plugin-api`, `grace-spring-boot`, `grace-util`
+- [ ] New modules: `grace-api`, `grace-boot`, `grace-plugin-api`, `grace-spring-boot`, `grace-util`, `grace-test-support`
 - [ ] Refactor `GrailsAutoConfiguration`, `GrailsApplicationPostProcessor`
 - [ ] Rename to `Grails`, `GrailsBuilder`
 - [ ] Remove deprecated API
@@ -191,3 +196,4 @@
 - [ ] Grace Profiles: update `base`, `web`, added new features: `bootstrap`, `bootstrap-sass`
 - [ ] GSP: support custom namespace for taglibs
 - [ ] Gradle version catalog
+- [ ] Grace Dynamic Modules

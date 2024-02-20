@@ -162,7 +162,7 @@
 - [ ] Improve GSP, TagLibs
 - [ ] Improve Grace Views
 
-## 2022.5.x (active)
+## 2022.5.x
 
 * JDK 11
 * Groovy 3.0.20

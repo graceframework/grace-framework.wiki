@@ -140,91 +140,6 @@
 - [ ] Migrate to Jakarta EE 9
 - [ ] Migrate to Apache Groovy 4
 
-## 2022.6.x
-
-* JDK 11
-* Groovy 3.0.20
-* Gradle 8
-* Grace Async & Events 5.6.x
-* Grace Cache 5.6.x
-* Grace Data 2022.6.x
-* Grace Data Hibernate 2022.6.x
-* Grace Database Migration 5.6.x
-* Grace Profiles: `base`, `plugin`, `profile`, `rest-api`, `web-plugin`, `web` 2022.6.x
-* Grace Scaffolding & Fields 5.6.x
-* Grace Views 5.6.x
-* SiteMesh 2.5.0 and 3.1.0
-* Spring Framework 5.3 and Spring Boot 2.7
-* Tomcat 9.0.84
-
-- [ ] Upgrade to SiteMesh 2.5.0, support 3.1.0
-- [ ] Improve CLI, add more commands
-- [ ] Improve GSP, TagLibs
-- [ ] Improve Grace Views
-
-## 2022.5.x
-
-* JDK 11
-* Groovy 3.0.20
-* Gradle 7.6, Support Gradle 8
-* Grace Async & Events 5.5.x
-* Grace Cache 5.5.x
-* Grace Data 2022.5.x
-* Grace Data Hibernate 2022.5.x
-* Grace Database Migration 5.5.x
-* Grace Profiles: `base`, `plugin`, `profile`, `rest-api`, `web-plugin`, `web` 2022.5.x
-* Grace Scaffolding & Fields 5.5.x
-* Grace Views 5.5.x
-* Spring Framework 5.3 and Spring Boot 2.7
-* Tomcat 9.0.84
-
-- [ ] Grace Generator API
-- [ ] Grace CLI
-- [ ] Make Grace `profile` optional, Reimplements profile commands
-- [ ] New commands `new`, `plugin new`, `generate`
-- [ ] Auto-Configure Plugins
-
-## 2022.4.x
-
-* JDK 11
-* Groovy 3.0.18
-* Gradle 7.6, Support Gradle 8
-* Grace Async & Events 5.4.x
-* Grace Cache 5.4.x
-* Grace Data 2022.4.x
-* Grace Data Hibernate 2022.4.x
-* Grace Database Migration 5.4.x
-* Grace Profiles: `base`, `plugin`, `profile`, `rest-api`, `web-plugin`, `web` 2022.4.x
-* Grace Scaffolding & Fields 5.4.x
-* Grace Views 5.4.x
-* SiteMesh 2.4.4
-* Spring Framework 5.3 and Spring Boot 2.7
-* Tomcat 9.0.78
-
-- [ ] Upgrade to SiteMesh 2.4.4
-- [ ] Refactor Grace Shell
-- [ ] New commands `about`, `console`, `runner`, `server`, `shell`
-
-## 2022.3.x
-
-* JDK 11
-* Groovy 3.0.18
-* Gradle 7.6, Support Gradle 8
-* Grace Async & Events 5.3.x
-* Grace Cache 5.3.x
-* Grace Data 2022.3.x
-* Grace Data Hibernate 2022.3.x
-* Grace Database Migration 5.3.x
-* Grace Profiles: `base`, `plugin`, `profile`, `rest-api`, `web-plugin`, `web` 2022.3.x
-* Grace Scaffolding & Fields 5.3.x
-* Grace Views 5.3.x
-* Spring Framework 5.3.28 and Spring Boot 2.7.13
-* Tomcat 9.0.76
-
-- [ ] Refactor `GlobalGrailsClassInjectorTransformation` `ArtefactTypeAstTransformation` `EntityASTTransformation` `ResourceTransform` `TagLibraryTransformer`
-- [ ] Refactor `ArtefactHandler` `ClassInjector` `TraitInjector`
-- [ ] Refine command `run`, implement Single File Application `web-micro`
-
 ## 2022.2.x
 
 * JDK 11
@@ -241,9 +156,9 @@
 * Spring Framework 5.3 and Spring Boot 2.7
 * Tomcat 9.0.76
 
-- [ ] Merge GSP into Grace Framework
-- [ ] GSP support JSP 2.2 and JSTL 1.2
-- [ ] Make custom TagLib namespace to be generalized and pluggable
+- [x] Merge GSP into Grace Framework
+- [x] GSP support JSP 2.2 and JSTL 1.2
+- [x] Make custom TagLib namespace to be generalized and pluggable
 
 ## 2022.1.x
 

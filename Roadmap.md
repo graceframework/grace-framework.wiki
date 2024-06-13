@@ -2,9 +2,9 @@
 
 ## 2024.0.x
 
-* JDK 17, 21
-* Groovy 4.0.18, support Groovy 5.0
-* Gradle 8
+* JDK 21, 23
+* Groovy 4.0, Support Groovy 5.0
+* Gradle 8, Support Gradle 9
 * Grace Async & Events 7.0.x
 * Grace Cache 7.0.x
 * Grace Data 2024.0.x
@@ -13,57 +13,18 @@
 * Grace Profiles: `base`, `plugin`, `profile`, `rest-api`, `web-plugin`, `web` 2024.0.x
 * Grace Scaffolding & Fields 7.0.x
 * Grace Views 7.0.x
-* Spring Framework 6.1 and Spring Boot 3.2
-* Tomcat 10.1.x
+* Spring Framework 6.2 and Spring Boot 3.4
+* Tomcat 10.2.x
 
 - [ ] Remove deprecated API
 - [ ] `grails.*` -> `grace.*`
 - [ ] `org.grails.*` -> `org.graceframework.*`
 
-## 2023.5.x
-
-* JDK 17, 21
-* Groovy 4.0.20, support Groovy 5.0
-* Gradle 8
-* Grace Async & Events 6.5.x
-* Grace Cache 6.5.x
-* Grace Data 2023.5.x
-* Grace Data Hibernate 2023.5.x
-* Grace Database Migration 6.5.x
-* Grace Profiles: `base`, `plugin`, `profile`, `rest-api`, `web-plugin`, `web` 2023.5.x
-* Grace Scaffolding & Fields 6.5.x
-* Grace Views 6.5.x
-* SiteMesh 3.2
-* Spring Framework 6.1 and Spring Boot 3.2
-* Tomcat 10.1.x
-
-- [ ] Upgrade to Spring Framework 6.1.x
-- [ ] Upgrade to Spring Boot 3.2.x
-
-## 2023.4.x
-
-* JDK 17
-* Groovy 4.0.17, support Groovy 5.0
-* Gradle 8
-* Grace Async & Events 6.4.x
-* Grace Cache 6.4.x
-* Grace Data 2023.4.x
-* Grace Data Hibernate 2023.4.x
-* Grace Database Migration 6.4.x
-* Grace Profiles: `base`, `plugin`, `profile`, `rest-api`, `web-plugin`, `web` 2023.4.x
-* Grace Scaffolding & Fields 6.4.x
-* Grace Views 6.4.x
-* SiteMesh 3.2
-* Spring Framework 6.0 and Spring Boot 3.1
-* Tomcat 10.1.x
-
-- [ ] Upgrade to Spring Boot 3.1.x
-
 ## 2023.3.x
 
 * JDK 17
-* Groovy 4.0.15
-* Gradle 7.6, Support Gradle 8
+* Groovy 4.0
+* Gradle 8
 * Grace Async & Events 6.3.x
 * Grace Cache 6.3.x
 * Grace Data 2023.3.x
@@ -72,7 +33,7 @@
 * Grace Profiles: `base`, `plugin`, `profile`, `rest-api`, `web-plugin`, `web` 2023.3.x
 * Grace Scaffolding & Fields 6.3.x
 * Grace Views 6.3.x
-* Spring Framework 6.0 and Spring Boot 3.0
+* Spring Framework 6.1 and Spring Boot 3.3
 * Tomcat 10.1.x
 
 - [ ] Grace Generator API
@@ -84,7 +45,7 @@
 ## 2023.2.x
 
 * JDK 17
-* Groovy 4.0.15
+* Groovy 4.0
 * Gradle 7.6, Support Gradle 8
 * Grace Async & Events 6.2.x
 * Grace Cache 6.2.x
@@ -94,8 +55,7 @@
 * Grace Profiles: `base`, `plugin`, `profile`, `rest-api`, `web-plugin`, `web` 2023.2.x
 * Grace Scaffolding & Fields 6.2.x
 * Grace Views 6.2.x
-* SiteMesh 2.4.4
-* Spring Framework 6.0 and Spring Boot 3.0
+* Spring Framework 6.1 and Spring Boot 3.2
 * Tomcat 10.1.x
 
 - [ ] Refactor Grace Shell
@@ -114,7 +74,8 @@
 * Grace Profiles: `base`, `plugin`, `profile`, `rest-api`, `web-plugin`, `web` 2023.1.x
 * Grace Scaffolding & Fields 6.1.x
 * Grace Views 6.1.x
-* Spring Framework 6.0 and Spring Boot 3.0
+* SiteMesh 2.7.0
+* Spring Framework 6.0 and Spring Boot 3.1
 * Tomcat 10.1.x
 
 - [ ] Refactor `GlobalGrailsClassInjectorTransformation` `ArtefactTypeAstTransformation` `EntityASTTransformation` `ResourceTransform` `TagLibraryTransformer`
@@ -124,7 +85,7 @@
 ## 2023.0.x
 
 * JDK 17
-* Groovy 4.0.15
+* Groovy 4.0.21
 * Gradle 7.6, Support Gradle 8
 * Grace Async & Events 6.0.x
 * Grace Cache 6.0.x
@@ -134,11 +95,12 @@
 * Grace Profiles: `base`, `plugin`, `profile`, `rest-api`, `web-plugin`, `web` 2023.0.x
 * Grace Scaffolding & Fields 6.0.x
 * Grace Views 6.0.x
+* SiteMesh 2.6.0
 * Spring Framework 6.0 and Spring Boot 3.0
 * Tomcat 10.1.x
 
-- [ ] Migrate to Jakarta EE 9
-- [ ] Migrate to Apache Groovy 4
+- [x] Migrate to Jakarta EE 9
+- [x] Migrate to Apache Groovy 4
 
 ## 2022.2.x
 
@@ -153,8 +115,9 @@
 * Grace Profiles: `base`, `plugin`, `profile`, `rest-api`, `web-plugin`, `web` 2022.2.x
 * Grace Scaffolding & Fields 5.2.x
 * Grace Views 5.2.x
+* SiteMesh 2.4.4
 * Spring Framework 5.3 and Spring Boot 2.7
-* Tomcat 9.0.76
+* Tomcat 9.0.x
 
 - [x] Merge GSP into Grace Framework
 - [x] GSP support JSP 2.2 and JSTL 1.2
@@ -173,6 +136,7 @@
 * Grace Profiles: `base`, `plugin`, `profile`, `rest-api`, `web-plugin`, `web` 2022.1.x
 * Grace Scaffolding & Fields 5.1.x
 * Grace Views 5.1.x
+* SiteMesh 2.4.2
 * Spring Framework 5.3 and Spring Boot 2.7
 * Tomcat 9.0.76
 
@@ -193,6 +157,7 @@
 * Grace Profiles: `base`, `plugin`, `profile`, `rest-api`, `web-plugin`, `web` 2022.0.x
 * Grace Scaffolding & Fields 5.0.x
 * Grace Views 5.0.x
+* SiteMesh 2.4.2
 * Spring Framework 5.3 and Spring Boot 2.7
 * Tomcat 9.0.76
 

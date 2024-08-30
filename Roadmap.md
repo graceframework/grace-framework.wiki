@@ -14,7 +14,7 @@
 * Spring Framework 6.2 and Spring Boot 3.4
 
 - [ ] Spring Framework 6.2
-- [ ] Spring Framework Boot 3.4
+- [ ] Spring Boot 3.4
 - [ ] Grace Generator API
 - [ ] Grace CLI
 - [ ] Make Grace `profile` optional, Reimplements profile commands
@@ -38,7 +38,7 @@
 * Spring Framework 6.1 and Spring Boot 3.3
 * Tomcat 10.1.x
 
-- [ ] Spring Framework Boot 3.3.x
+- [ ] Spring Boot 3.3.x
 
 ## 2024.0.x
 
@@ -58,7 +58,7 @@
 * Tomcat 10.1.x
 
 - [ ] Spring Framework 6.1.x
-- [ ] Spring Framework Boot 3.2.x
+- [ ] Spring Boot 3.2.x
 - [ ] SiteMesh 2.7.0
 - [ ] Refactor `GlobalGrailsClassInjectorTransformation` `ArtefactTypeAstTransformation` `EntityASTTransformation` `ResourceTransform` `TagLibraryTransformer`
 - [ ] Refactor `ArtefactHandler` `ClassInjector` `TraitInjector`
@@ -80,7 +80,7 @@
 * Spring Framework 6.0.23 and Spring Boot 3.1.12
 * Tomcat 10.1.x
 
-- [ ] Spring Framework Boot 3.1.12
+- [ ] Spring Boot 3.1.12
 
 ## 2023.0.x
 
@@ -102,7 +102,7 @@
 - [x] Java 17
 - [x] Jakarta EE 9
 - [x] Spring Framework 6.0.23
-- [x] Spring Framework Boot 3.0.13
+- [x] Spring Boot 3.0.13
 - [x] Tomcat 10.1.x
 - [x] Apache Groovy 4
 - [x] CLI: Application Templates

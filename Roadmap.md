@@ -59,6 +59,7 @@
 
 - [ ] Spring Framework 6.1.x
 - [ ] Spring Framework Boot 3.2.x
+- [ ] SiteMesh 2.7.0
 - [ ] Refactor `GlobalGrailsClassInjectorTransformation` `ArtefactTypeAstTransformation` `EntityASTTransformation` `ResourceTransform` `TagLibraryTransformer`
 - [ ] Refactor `ArtefactHandler` `ClassInjector` `TraitInjector`
 - [ ] Refine command `run`, implement Single File Application `web-micro`

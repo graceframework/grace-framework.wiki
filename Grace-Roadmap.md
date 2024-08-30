@@ -1,23 +1,3 @@
-# Grace Roadmap
-
-## 2026.0.x
-
-* JDK 23
-* Groovy 5.0
-* Gradle 9, Support Gradle 10
-* Grace Async & Events 9.0.x
-* Grace Cache 9.0.x
-* Grace Data 2026.0.x
-* Grace Data Hibernate 2026.0.x
-* Grace Database Migration 9.0.x
-* Grace Profiles: `base`, `plugin`, `profile`, `rest-api`, `web-plugin`, `web` 2026.0.x
-* Grace Scaffolding & Fields 9.0.x
-* Grace Views 9.0.x
-* Spring Framework 6.2 and Spring Boot 3.6
-
-- [ ] `grails.*` -> `grace.*`
-- [ ] `org.grails.*` -> `org.graceframework.*`
-
 ## 2025.0.x
 
 * JDK 21, 23

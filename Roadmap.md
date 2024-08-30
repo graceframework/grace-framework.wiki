@@ -13,6 +13,8 @@
 * Grace Views 8.0.x
 * Spring Framework 6.2 and Spring Boot 3.4
 
+- [ ] Spring Framework 6.2
+- [ ] Spring Framework Boot 3.4
 - [ ] Grace Generator API
 - [ ] Grace CLI
 - [ ] Make Grace `profile` optional, Reimplements profile commands
@@ -36,6 +38,8 @@
 * Spring Framework 6.1 and Spring Boot 3.3
 * Tomcat 10.1.x
 
+- [ ] Spring Framework Boot 3.3.x
+
 ## 2024.0.x
 
 * JDK 17, 21
@@ -53,6 +57,8 @@
 * Spring Framework 6.1 and Spring Boot 3.2
 * Tomcat 10.1.x
 
+- [ ] Spring Framework 6.1.x
+- [ ] Spring Framework Boot 3.2.x
 - [ ] Refactor `GlobalGrailsClassInjectorTransformation` `ArtefactTypeAstTransformation` `EntityASTTransformation` `ResourceTransform` `TagLibraryTransformer`
 - [ ] Refactor `ArtefactHandler` `ClassInjector` `TraitInjector`
 - [ ] Refine command `run`, implement Single File Application `web-micro`
@@ -73,6 +79,8 @@
 * Spring Framework 6.0.23 and Spring Boot 3.1.12
 * Tomcat 10.1.x
 
+- [ ] Spring Framework Boot 3.1.12
+
 ## 2023.0.x
 
 * JDK 17
@@ -90,8 +98,13 @@
 * Spring Framework 6.0.23 and Spring Boot 3.0.13
 * Tomcat 10.1.x
 
-- [x] Migrate to Jakarta EE 9
-- [x] Migrate to Apache Groovy 4
+- [x] Java 17
+- [x] Jakarta EE 9
+- [x] Spring Framework 6.0.23
+- [x] Spring Framework Boot 3.0.13
+- [x] Tomcat 10.1.x
+- [x] Apache Groovy 4
+- [x] CLI: Application Templates
 
 ## 2022.2.x
 

@@ -19,6 +19,23 @@
 - [ ] Grace CLI
 - [ ] Make Grace `profile` optional, Reimplements profile commands
 - [ ] New commands `new`, `plugin new`, `generate`
+
+## 2024.2.x
+
+* JDK 17, 21
+* Groovy 4.0
+* Gradle 8, Support Gradle 9
+* Grace Async & Events 7.2.x
+* Grace Cache 7.2.x
+* Grace Data 2024.2.x
+* Grace Data Hibernate 2024.2.x
+* Grace Database Migration 7.2.x
+* Grace Profiles: `base`, `plugin`, `profile`, `rest-api`, `starter`, `web-plugin`, `web` 2024.2.x
+* Grace Scaffolding & Fields 7.2.x
+* Grace Views 7.2.x
+* Spring Framework 6.1 and Spring Boot 3.3
+* Tomcat 10.1.x
+
 - [ ] Refactor Grace Shell
 - [ ] New commands `about`, `console`, `runner`, `server`, `shell`
 
@@ -39,6 +56,7 @@
 * Tomcat 10.1.x
 
 - [ ] Spring Boot 3.3.x
+- [ ] Improve Gradle Plugin
 
 ## 2024.0.x
 

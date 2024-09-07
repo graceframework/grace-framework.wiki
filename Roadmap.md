@@ -99,6 +99,7 @@
 * Tomcat 10.1.x
 
 - [ ] Spring Boot 3.1.12
+- [ ] Update Dependencies
 
 ## 2023.0.x
 

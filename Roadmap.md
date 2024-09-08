@@ -86,7 +86,7 @@
 
 ## 2023.1.x
 
-* JDK 17, 21
+* JDK 17
 * Groovy 4.0.22
 * Gradle 7.6, Support Gradle 8
 * Grace Async & Events 6.1.x

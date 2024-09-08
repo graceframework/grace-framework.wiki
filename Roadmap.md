@@ -74,10 +74,12 @@
 * SiteMesh 2.7.0
 * Spring Framework 6.1 and Spring Boot 3.2
 * Tomcat 10.1.x
+* Hibernate 6.2.x
 
 - [ ] Spring Framework 6.1.x
 - [ ] Spring Boot 3.2.x
 - [ ] SiteMesh 2.7.0
+- [ ] Hibernate 6.2
 - [ ] Refactor `GlobalGrailsClassInjectorTransformation` `ArtefactTypeAstTransformation` `EntityASTTransformation` `ResourceTransform` `TagLibraryTransformer`
 - [ ] Refactor `ArtefactHandler` `ClassInjector` `TraitInjector`
 - [ ] Refine command `run`, implement Single File Application `web-micro`

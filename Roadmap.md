@@ -1,7 +1,7 @@
 ## 2025.0.x
 
 * JDK 21, 23
-* Groovy 4.0
+* Groovy 4.0, Support 5.0
 * Gradle 8, Support Gradle 9
 * Grace Async & Events 8.0.x
 * Grace Cache 8.0.x
@@ -11,38 +11,19 @@
 * Grace Profiles: `base`, `plugin`, `profile`, `rest-api`, `starter`, `web-plugin`, `web` 2025.0.x
 * Grace Scaffolding & Fields 8.0.x
 * Grace Views 8.0.x
-* Spring Framework 6.2 and Spring Boot 3.4
+* Spring Framework 6.2.x and Spring Boot 3.5.x
 
-- [ ] Spring Framework 6.2
-- [ ] Spring Boot 3.4
+- [ ] Spring Framework 6.2.x
+- [ ] Spring Boot 3.5.x
 - [ ] Grace Generator API
 - [ ] Grace CLI
 - [ ] Make Grace `profile` optional, Reimplements profile commands
 - [ ] New commands `new`, `plugin new`, `generate`
 
-## 2024.2.x
-
-* JDK 17, 21
-* Groovy 4.0
-* Gradle 8, Support Gradle 9
-* Grace Async & Events 7.2.x
-* Grace Cache 7.2.x
-* Grace Data 2024.2.x
-* Grace Data Hibernate 2024.2.x
-* Grace Database Migration 7.2.x
-* Grace Profiles: `base`, `plugin`, `profile`, `rest-api`, `starter`, `web-plugin`, `web` 2024.2.x
-* Grace Scaffolding & Fields 7.2.x
-* Grace Views 7.2.x
-* Spring Framework 6.1 and Spring Boot 3.3
-* Tomcat 10.1.x
-
-- [ ] Refactor Grace Shell
-- [ ] New commands `about`, `console`, `runner`, `server`, `shell`
-
 ## 2024.1.x
 
 * JDK 17, 21
-* Groovy 4.0
+* Groovy 4.0, Support 5.0
 * Gradle 8, Support Gradle 9
 * Grace Async & Events 7.1.x
 * Grace Cache 7.1.x
@@ -52,16 +33,17 @@
 * Grace Profiles: `base`, `plugin`, `profile`, `rest-api`, `starter`, `web-plugin`, `web` 2024.1.x
 * Grace Scaffolding & Fields 7.1.x
 * Grace Views 7.1.x
-* Spring Framework 6.1 and Spring Boot 3.3
+* Spring Framework 6.2.x and Spring Boot 3.4.x
 * Tomcat 10.1.x
 
-- [ ] Spring Boot 3.3.x
 - [ ] Improve Gradle Plugin
+- [ ] Refactor Grace Shell
+- [ ] New commands `about`, `console`, `runner`, `server`, `shell`
 
 ## 2024.0.x
 
 * JDK 17, 21
-* Groovy 4.0.22
+* Groovy 4.0, Support 5.0
 * Gradle 8, Support Gradle 9
 * Grace Async & Events 7.0.x
 * Grace Cache 7.0.x
@@ -72,22 +54,62 @@
 * Grace Scaffolding & Fields 7.0.x
 * Grace Views 7.0.x
 * SiteMesh 2.7.0
-* Spring Framework 6.1 and Spring Boot 3.2
+* Spring Framework 6.2.x and Spring Boot 3.4.x
 * Tomcat 10.1.x
-* Hibernate 6.2.x
+* Hibernate 6.4.x
 
-- [ ] Spring Framework 6.1.x
-- [ ] Spring Boot 3.2.x
+- [ ] Spring Framework 6.2.x
+- [ ] Spring Boot 3.4.x
 - [ ] SiteMesh 2.7.0
-- [ ] Hibernate 6.2
+- [ ] Hibernate 6.6
 - [ ] Refactor `GlobalGrailsClassInjectorTransformation` `ArtefactTypeAstTransformation` `EntityASTTransformation` `ResourceTransform` `TagLibraryTransformer`
 - [ ] Refactor `ArtefactHandler` `ClassInjector` `TraitInjector`
 - [ ] Refine command `run`, implement Single File Application `web-micro`
 
+## 2023.3.x
+
+* JDK 17
+* Groovy 4.0.24
+* Gradle 8.x
+* Grace Async & Events 6.3.x
+* Grace Cache 6.3.x
+* Grace Data 2023.3.x
+* Grace Data Hibernate 2023.3.x
+* Grace Database Migration 6.3.x
+* Grace Profiles: `base`, `plugin`, `profile`, `rest-api`, `starter`, `web-plugin`, `web` 2023.3.x
+* Grace Scaffolding & Fields 6.3.x
+* Grace Views 6.3.x
+* Spring Framework 6.1.x and Spring Boot 3.3.x
+* Tomcat 10.1.x
+
+- [ ] Spring Boot 3.3.x
+- [ ] Update Dependencies
+
+## 2023.2.x
+
+* JDK 17
+* Groovy 4.0.24
+* Gradle 8.x
+* Grace Async & Events 6.2.x
+* Grace Cache 6.2.x
+* Grace Data 2023.2.x
+* Grace Data Hibernate 2023.2.x
+* Grace Database Migration 6.2.x
+* Grace Profiles: `base`, `plugin`, `profile`, `rest-api`, `starter`, `web-plugin`, `web` 2023.2.x
+* Grace Scaffolding & Fields 6.2.x
+* Grace Views 6.2.x
+* Spring Framework 6.1.x and Spring Boot 3.2.x
+* Tomcat 10.1.x
+
+- [ ] Spring Boot 3.2.x
+- [ ] Update Dependencies
+- [ ] GORM & Hibernate 6.3
+- [ ] Improve CLI
+
 ## 2023.1.x
 
 * JDK 17
-* Groovy 4.0.22
+* Groovy 4.0.24
 * Gradle 7.6, Support Gradle 8
 * Grace Async & Events 6.1.x
 * Grace Cache 6.1.x
@@ -100,13 +122,16 @@
 * Spring Framework 6.0.23 and Spring Boot 3.1.12
 * Tomcat 10.1.x
 
-- [ ] Spring Boot 3.1.12
-- [ ] Update Dependencies
+- [x] Spring Boot 3.1.12
+- [x] Update Dependencies
+- [x] Auto-configure all the plugins
+- [x] Adds Configuration metadata files
+- [x] New CLI flags: `boot-version`, `minimal`
 
 ## 2023.0.x
 
 * JDK 17
-* Groovy 4.0.22
+* Groovy 4.0.23
 * Gradle 7.6, Support Gradle 8
 * Grace Async & Events 6.0.x
 * Grace Cache 6.0.x

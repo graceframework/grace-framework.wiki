@@ -2,23 +2,19 @@
 
 * JDK 21, 23
 * Groovy 4.0, Support 5.0
-* Gradle 8, Support Gradle 9
+* Gradle 9
 * Grace Async & Events 8.0.x
 * Grace Cache 8.0.x
 * Grace Data 2025.0.x
 * Grace Data Hibernate 2025.0.x
 * Grace Database Migration 6.3.x
-* Grace Profiles: `base`, `plugin`, `profile`, `rest-api`, `starter`, `web-plugin`, `web` 2025.0.x
+* Grace Profiles: `base`, `plugin`, `profile`, `web` 2025.0.x
 * Grace Scaffolding & Fields 8.0.x
 * Grace Views 8.0.x
-* Spring Framework 6.2.x and Spring Boot 3.5.x
+* Spring Framework 7.x and Spring Boot 4.x
 
-- [ ] Spring Framework 6.2.x
-- [ ] Spring Boot 3.5.x
-- [ ] Grace Generator API
-- [ ] Grace CLI
-- [ ] Make Grace `profile` optional, Reimplements profile commands
-- [ ] New commands `new`, `plugin new`, `generate`
+- [ ] Spring Framework 7.0
+- [ ] Spring Boot 4.0
 
 ## 2024.1.x
 
@@ -30,15 +26,17 @@
 * Grace Data 2024.1.x
 * Grace Data Hibernate 2024.1.x
 * Grace Database Migration 7.1.x
-* Grace Profiles: `base`, `plugin`, `profile`, `rest-api`, `starter`, `web-plugin`, `web` 2024.1.x
+* Grace Profiles: `base`, `plugin`, `profile`, `web` 2024.1.x
 * Grace Scaffolding & Fields 7.1.x
 * Grace Views 7.1.x
-* Spring Framework 6.2.x and Spring Boot 3.4.x
+* Spring Framework 6.2.x and Spring Boot 3.5.x
 * Tomcat 10.1.x
 
 - [ ] Improve Gradle Plugin
 - [ ] Refactor Grace Shell
 - [ ] New commands `about`, `console`, `runner`, `server`, `shell`
+- [ ] Make Grace `profile` optional, Reimplements profile commands
+- [ ] New commands `new`, `plugin new`, `generate`
 
 ## 2024.0.x
 
@@ -50,23 +48,24 @@
 * Grace Data 2024.0.x
 * Grace Data Hibernate 2024.0.x
 * Grace Database Migration 7.0.x
-* Grace Profiles: `base`, `plugin`, `profile`, `rest-api`, `starter`, `web-plugin`, `web` 2024.0.x
+* Grace Profiles: `base`, `plugin`, `profile`, `web` 2024.0.x
 * Grace Scaffolding & Fields 7.0.x
 * Grace Views 7.0.x
 * SiteMesh 2.7.0
 * Spring Framework 6.2.x and Spring Boot 3.4.x
 * Tomcat 10.1.x
-* Hibernate 6.4.x
+* Hibernate 6.6.x
 
 - [ ] Spring Framework 6.2.x
 - [ ] Spring Boot 3.4.x
 - [ ] SiteMesh 2.7.0
-- [ ] Hibernate 6.6
+- [ ] Refacotr Grace Async & Events, Views
+- [ ] Hibernate 6.6.x
 - [ ] Refactor `GlobalGrailsClassInjectorTransformation` `ArtefactTypeAstTransformation` `EntityASTTransformation` `ResourceTransform` `TagLibraryTransformer`
 - [ ] Refactor `ArtefactHandler` `ClassInjector` `TraitInjector`
 - [ ] Refine command `run`, implement Single File Application `web-micro`
 
-## 2023.3.x
+## 2023.3.x (Active Development)
 
 * JDK 17
 * Groovy 4.0.24
@@ -82,8 +81,10 @@
 * Spring Framework 6.1.x and Spring Boot 3.3.x
 * Tomcat 10.1.x
 
-- [ ] Spring Boot 3.3.x
-- [ ] Update Dependencies
+- [x] Spring Boot 3.3.x
+- [x] Update Dependencies
+- [ ] Improve Plugins
+- [ ] Add Documentation for Users and Developers
 
 ## 2023.2.x
 
@@ -101,10 +102,14 @@
 * Spring Framework 6.1.x and Spring Boot 3.2.x
 * Tomcat 10.1.x
 
-- [ ] Spring Boot 3.2.x
-- [ ] Update Dependencies
-- [ ] GORM & Hibernate 6.3
-- [ ] Improve CLI
+- [x] Spring Boot 3.2.x
+- [x] Update Dependencies
+- [x] Auto-configure GrailsApplication and GrailsPluginManager
+- [x] Support Multiple Data Sources
+- [x] Publish Gradle Plugins to Plugin Portal
+- [x] Improve CLI
+- [x] Grace Generator API
+- [x] New CLI Commands: `generate`, `destroy`
 
 ## 2023.1.x
 

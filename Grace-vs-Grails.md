@@ -2,4 +2,8 @@
 
 The core framework is very extensible and there are numerous [Plugins](https://github.com/grace-plugins/) available that provide easy integration of add-on features.
 
-Grace inherits the excellent concepts and designs of Grails, and based on this, has undergone significant restructuring to ensure that each module is independent and decoupled, such as Grace API, Grace Boot, Grace CLI, Grace Plugin API, Grace Spring Boot, while also addressing a large number of long-standing bugs.
+Grace inherits the excellent concepts and designs of Grails, and based on this, has undergone significant restructuring to ensure that each module is independent and decoupled, such as [Grace API](https://github.com/graceframework/grace-framework/tree/2023.3.x/grace-api), [Grace Boot](https://github.com/graceframework/grace-framework/tree/2023.3.x/grace-boot), [Grace CLI](https://github.com/graceframework/grace-framework/tree/2023.3.x/grace-cli), [Grace Plugin API](https://github.com/graceframework/grace-framework/tree/2023.3.x/grace-plugin-api), [Grace Spring Boot](https://github.com/graceframework/grace-framework/tree/2023.3.x/grace-spring-boot), while also addressing a large number of long-standing bugs.
+
+Grace provides its' own [Spring Boot Starters](https://docs.spring.io/spring-boot/reference/features/developing-auto-configuration.html#features.developing-auto-configuration.custom-starter) - [Grace Boot](https://github.com/graceframework/grace-framework/tree/2023.3.x/grace-boot/README.md), as an [AutoConfiguration](https://github.com/graceframework/grace-framework/tree/2023.3.x/grace-boot/src/main/groovy/grails/boot/config/GrailsAutoConfiguration.java), it will load all other modules and plugins. Grace follows good modular design, and these modules can be used independently in Spring Boot applications.
+
+

@@ -15,6 +15,9 @@
 
 - [ ] Spring Framework 7.0
 - [ ] Spring Boot 4.0
+- [ ] Modularize codebase
+- [ ] Groovy 5.0
+- [ ] Hibernate 7.0.x
 
 ## 2024.1.x
 
@@ -56,16 +59,18 @@
 * Tomcat 10.1.x
 * Hibernate 6.6.x
 
-- [ ] Spring Framework 6.2.x
-- [ ] Spring Boot 3.4.x
+- [x] Spring Framework 6.2.x
+- [x] Spring Boot 3.4.x
 - [ ] SiteMesh 2.7.0
 - [ ] Refacotr Grace Async & Events, Views
 - [ ] Hibernate 6.6.x
-- [ ] Refactor `GlobalGrailsClassInjectorTransformation` `ArtefactTypeAstTransformation` `EntityASTTransformation` `ResourceTransform` `TagLibraryTransformer`
-- [ ] Refactor `ArtefactHandler` `ClassInjector` `TraitInjector`
-- [ ] Refine command `run`, implement Single File Application `web-micro`
+- [x] Refactor `GlobalGrailsClassInjectorTransformation` `ArtefactTypeAstTransformation` `EntityASTTransformation` `ResourceTransform` `TagLibraryTransformer`
+- [x] Refactor `ArtefactHandler` `ClassInjector` `TraitInjector`
+- [x] Refine command `run`, implement Single File Application `web-micro`
+- [ ] Integrate with Spring Boot DevTools and support hot reloading
+- [ ] Streamline profiles into four: `base`, `profile`, `plugin`, `web`
 
-## 2023.3.x (Active Development)
+## 2023.3.x
 
 * JDK 17
 * Groovy 4.0.24
@@ -83,8 +88,8 @@
 
 - [x] Spring Boot 3.3.x
 - [x] Update Dependencies
-- [ ] Improve Plugins
-- [ ] Add Documentation for Users and Developers
+- [x] Improve Plugins
+- [x] Add Documentation for Users and Developers
 
 ## 2023.2.x
 
